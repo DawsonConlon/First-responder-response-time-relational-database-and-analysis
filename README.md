@@ -51,7 +51,7 @@ We built one relational database of **3,004,527 emergency calls** from the 2025 
 |------------------------|------------------------|------------------------|
 | Q1 | Are there more incidents in winter (Nov, Dec, Jan) than in summer (Jun, Jul, Aug)? | **No**, except in San Francisco. NYC, Seattle and Waterloo had more calls per day in summer. San Francisco had 774 per day in winter and 722 per day in summer. |
 | Q2 | Are average response times longer in winter? | **No.** All four cities were slower in summer. The gap ranged from about 0.1 min in San Francisco to about 11 min in Seattle. |
-| Q3 | What is the longest recorded response time in each city? | Seattle: 16.4 days (theft). Waterloo: 4.9 days (break & enter). NYC: 1.3 days (investigate possible crime). San Francisco: 3.2 hours (medical). These are probably recording errors, not real travel times. |
+| Q3 | What is the longest recorded response time in each city? | Seattle: 16.4 days (theft). Waterloo: 4.9 days (break & enter). NYC: 1.3 days (investigate possible crime). San Francisco: 3.2 hours (medical). |
 | Q4 | How long do first responders take to arrive, on average? | **40.2 minutes** across all calls. San Francisco 7.0, Waterloo 29.9, NYC 39.8, Seattle 102.9. |
 | Q5 | Does city size affect response time? | **Not clearly.** Population predicts the number of calls but not response speed. |
 
