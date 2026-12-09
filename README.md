@@ -1,4 +1,4 @@
-# First Responder Response Time Relatinal Database And Analysis
+# First Responder Response Time Relational Database And Analysis
 
 
 ## Abstract
